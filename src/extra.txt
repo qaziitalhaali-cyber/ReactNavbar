@@ -1,0 +1,110 @@
+<div className={menuOpen ? "openLinksInvert" : "openLinks"}>
+        {prductsOpen ? (
+          // <div className="main-links-screen">
+            <div
+              className="openNavLink"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              <p>PRODUCTS</p>
+              <img
+                src="/src/assets/images/icons8-expand-arrow-24.png"
+                alt=""
+                width="10px"
+              />
+            </div>
+          // </div>
+        ) : (
+          <div className="main-links-screen-products">
+            <div
+              className="products-back"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              back
+            </div>
+          </div>
+        )}
+        {soutionsOpen ? (
+          // <div className="main-links-screen">
+            <div
+              className="openNavLink"
+              onClick={() => setsolutionsOpen(!soutionsOpen)}
+            >
+              <p>SOLUTIONS</p>
+              <img
+                src="/src/assets/images/icons8-expand-arrow-24.png"
+                alt=""
+                width="10px"
+              />
+            </div>
+          // </div>
+        ) : (
+          <div className="main-links-screen-products">
+            <div
+              className="products-back"
+              onClick={() => setsolutionsOpen(!soutionsOpen)}
+            >
+              back Solutions
+            </div>
+          </div>
+        )}
+        {prductsOpen ? (
+          // <div className="main-links-screen">
+            <div
+              className="openNavLink"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              <p>FEATURES</p>
+              <img
+                src="/src/assets/images/icons8-expand-arrow-24.png"
+                alt=""
+                width="10px"
+              />
+            </div>
+          // </div>
+        ) : (
+          <div className="main-links-screen-products">
+            <div
+              className="products-back"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              back
+            </div>
+          </div>
+        )}
+        {prductsOpen ? (
+          // <div className="main-links-screen">
+            <div
+              className="openNavLink"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              <p>RESOURCES</p>
+              <img
+                src="/src/assets/images/icons8-expand-arrow-24.png"
+                alt=""
+                width="10px"
+              />
+            </div>
+          // </div>
+        ) : (
+          <div className="main-links-screen-products">
+            <div
+              className="products-back"
+              onClick={() => setprductsOpen(!prductsOpen)}
+            >
+              back
+            </div>
+          </div>
+        )}
+            <div className="openNavLink">
+              <p>PRICING</p>
+            </div>
+            <div className="openNavLink">
+              <p>DASHBOARD</p>
+            </div>
+      </div>
+
+
+yh code deikhiye or suniye jb mn products links pr click krtaa hu to new div open ho jaati hay yh wali hide rehti hy a
+lekin jesay hi mn solution walay link pr click krtaa hu to products wala link jo mujhay show ho jataa hay 
+mn chahtaa hu k solution walay link ya div pr click krnay say bhi aik new div hi show ho saari ki sari products wala link show na ho 
+
